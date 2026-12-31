@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -3450,8 +3449,8 @@ function exportAsText() {
 
 /* ============ AI 图像生成配置 ============ */
 const AI_CONFIG = {
-  apiUrl: 'https://api.maibao.chat/v1',
-  apiKey: 'sk-10OHrqZp2AtWgsciUgkfD74qUtoEbmIu6yn0bLz0aLmYmsMa',
+  apiUrl: '',
+  apiKey: '',
   model: 'gpt-image-2',
   size: '1024x1024',
   imageCache: {} // {dishId: imageUrl or base64}
