@@ -797,6 +797,7 @@
       <span class="preset-chip" data-preset="health">🩺 三高</span>
       <span class="preset-chip" data-preset="kids">👶 小朋友</span>
       <span class="preset-chip" data-preset="jiangzhe">🍃 江浙</span>
+      <span class="preset-chip" data-preset="hainan">🥥 海南</span>
       <span class="preset-chip" data-preset="canton">🦐 广东</span>
       <span class="preset-chip" data-preset="fujian">🥟 福建</span>
       <span class="preset-chip" data-preset="hunan">🌶 湘菜</span>
@@ -902,6 +903,7 @@
   <p id="sweetBrowseNote" hidden>这里可以看做法，首页仍会排除甜口菜。</p>
   <div class="tabs" id="cuisineTabsMenu">
     <div class="tab active" data-cuisine="all">All · 全部</div>
+    <div class="tab" data-cuisine="hainan">海南菜</div>
     <div class="tab" data-cuisine="local">厨师</div>
     <div class="tab" data-cuisine="canton">广东</div>
     <div class="tab" data-cuisine="jiangzhe">江浙</div>
@@ -2721,11 +2723,45 @@ const RECIPE_CATALOG = [
 {id:1409,name:"打抛荷包蛋炒肉",cat:"荤素",sub:"猪肉",cuisine:"local",icon:"🍳",time:20,tags:["泰式","打抛猪","打拋豬","打抛肉","肉末","九层塔","下饭"],
  ingredients:[{n:"猪肉末",a:"250g"},{n:"鸡蛋",a:"3个"},{n:"打抛叶（圣罗勒）",a:"20g"},{n:"红小米辣",a:"1个，可省略"},{n:"生抽",a:"12ml"},{n:"蚝油",a:"10g"},{n:"清水",a:"25ml"},{n:"食用油",a:"20ml"}],
  steps:["打抛叶洗净，摘下叶片，沥干水分。红小米辣切小圈，不吃辣可以省略。将生抽、蚝油和清水调匀。","平底锅放15ml油，鸡蛋逐个打入，煎到边缘金黄，翻面煎至蛋黄凝固。盛出，切成大块。","锅中补5ml油，放入猪肉末，中大火摊开煎约1分钟，再用锅铲拨散，继续炒约3分钟，至肉末熟透、边缘微焦。","加入红小米辣炒香，倒入调好的酱汁，煮开后放回荷包蛋，轻轻翻炒约30秒，让蛋块吸足肉汁。","撒入打抛叶，大火翻匀约15秒，叶片刚变软就出锅。"],
- tip:"荷包蛋切大块，回锅时不容易碎。买不到圣罗勒可以用九层塔代替，香气会更柔和。"}
+ tip:"荷包蛋切大块，回锅时不容易碎。买不到圣罗勒可以用九层塔代替，香气会更柔和。"},
+
+/* ============ 海南菜 · 家常做法 ============ */
+{id:1501,name:"海南鸡饭",cat:"荤素",sub:"禽类",cuisine:"hainan",icon:"🍗",time:65,tags:["海南","海南菜","琼菜","文昌鸡","鸡油饭","沙姜鸡饭","主食"],
+ ingredients:[{n:"带皮鸡全腿",a:"2只，约600g"},{n:"大米",a:"200g"},{n:"鸡油",a:"10g"},{n:"生姜",a:"4片"},{n:"鲜沙姜",a:"10g"},{n:"小青桔",a:"3个"},{n:"生抽",a:"15ml"},{n:"黄瓜",a:"半根"},{n:"盐",a:"2g"},{n:"清水",a:"约1.2L"}],
+ steps:["淘净大米沥干。锅里放水、生姜和盐，煮开后放入鸡腿，水要没过鸡肉。","水再次煮开后转小火，保持微沸约25分钟。用温度计测鸡腿最厚处，避开骨头，中心达到75℃再捞起，放到干净的熟食盘里盖好。","用鸡油把大米炒香约2分钟，倒进电饭锅。用刚才煮开的鸡汤代替清水，加至对应米量的水位线，按正常煮饭程序煮熟。","黄瓜洗净切片，沙姜擦成末。小青桔挤汁去籽，混合沙姜末和生抽做蘸汁。","鸡腿用熟食刀板去骨切块，铺在鸡油饭上，配黄瓜和单独盛放的蘸汁。"],
+ tip:"优先选文昌鸡腿。买不到鸡油，可以从鸡腿边缘剪下少许鸡皮，小火煸出油再炒米。鸡汤已带咸味，煮饭不必另加盐。"},
+{id:1502,name:"藤桥排骨",cat:"纯荤",sub:"猪肉",cuisine:"hainan",icon:"🍖",time:65,tags:["海南","海南菜","琼菜","三亚","藤桥炸排骨","甜口","甜味烧肉","蜜汁焦香"],
+ ingredients:[{n:"猪肋排小段",a:"500g"},{n:"姜",a:"15g"},{n:"蒜",a:"2瓣"},{n:"生抽",a:"15ml"},{n:"蜂蜜",a:"10g"},{n:"清水",a:"25ml"},{n:"玉米淀粉",a:"18g"},{n:"食用油",a:"约300ml，炸用"}],
+ steps:["选约3厘米长的小排，吸干表面水分。姜蒜拍碎，添清水揉出汁，滤掉碎末。","排骨用姜蒜汁、生抽和蜂蜜抓匀，放冰箱冷藏腌40分钟。","沥掉腌汁，薄薄裹上玉米淀粉，静置3分钟让表面回潮。","小深锅放油，油量不超过锅深一半。加热至约155℃，分批放入小排，中小火炸约8至10分钟，中途翻面。","用温度计检查最厚处，避开骨头，中心达到75℃并且外壳金黄后捞出沥油。厚块可降低油温继续炸熟。"],
+ tip:"甜味来自腌汁里的少量蜂蜜。滤净姜蒜碎、油温别太高，排骨会有一层薄脆的壳，里面仍然多汁。"},
+{id:1503,name:"海南酸瓜炒牛肉",cat:"荤素",sub:"牛肉",cuisine:"hainan",icon:"🥩",time:20,tags:["海南","海南菜","琼菜","酸瓜炒牛肉","酸西瓜","腌小西瓜","牛肉精选","下饭"],
+ ingredients:[{n:"牛里脊",a:"250g"},{n:"海南酸瓜（原味）",a:"160g"},{n:"姜丝",a:"8g"},{n:"生抽",a:"8ml"},{n:"淀粉",a:"5g"},{n:"清水",a:"15ml"},{n:"食用油",a:"18ml"}],
+ steps:["牛肉逆纹切成薄片，加生抽、清水和淀粉抓匀，淋少许油拌开，腌10分钟。","酸瓜沥干切成薄片。若偏咸，先用清水快速冲一下，再挤干。","热锅不放油，下酸瓜炒约1分钟，表面水汽收干就盛出。","锅中倒入余油，炒香姜丝。牛肉摊开大火快炒，翻至几乎全熟。","倒回酸瓜，快速翻匀，炒至牛肉完全熟透就起锅。"],
+ tip:"这里的酸瓜是海南用嫩小西瓜或西瓜皮做的腌菜。选配料简单、无辣的原味款，先尝咸度再决定要不要补盐。"},
+{id:1504,name:"虾酱炒地瓜叶",cat:"荤素",sub:"叶菜",cuisine:"hainan",icon:"🌿",time:12,tags:["海南","海南菜","琼菜","青菜","番薯叶","红薯叶","快炒","虾酱"],
+ ingredients:[{n:"地瓜叶嫩梢",a:"350g"},{n:"原味虾酱",a:"6g"},{n:"姜丝",a:"5g"},{n:"清水",a:"15ml"},{n:"食用油",a:"15ml"}],
+ steps:["摘掉硬梗，嫩茎和叶片分开放，洗净后充分沥干。","虾酱加一勺清水调开。锅中热油，先放姜丝，再转小火把虾酱炒出香味。","转大火，下嫩茎翻炒约40秒，再放叶片，从锅底往上翻。","继续炒约2分钟，等虾酱熟透、叶片变软且嫩茎断生就装盘。"],
+ tip:"虾酱本身够咸，先不放盐。叶子沥干再入锅，炒出来的香味更集中。"},
+{id:1505,name:"海口斋菜煲",cat:"纯素",sub:"蔬菜",cuisine:"hainan",icon:"🥘",time:30,tags:["海南","海南菜","琼菜","斋菜煲","青菜","南乳","素菜煲"],
+ ingredients:[{n:"大白菜",a:"250g"},{n:"泡发腐竹",a:"100g"},{n:"鲜香菇",a:"5朵"},{n:"鲜木耳",a:"60g"},{n:"油豆腐",a:"6个"},{n:"绿豆粉丝",a:"40g"},{n:"原味南乳",a:"1小块，约12g"},{n:"姜片",a:"3片"},{n:"食用油",a:"12ml"},{n:"热水",a:"350ml"}],
+ steps:["粉丝用温水泡软沥干。白菜梗、叶分切，腐竹切段，木耳撕小朵，香菇切片，油豆腐对半切开。","把南乳用少量热水压散。锅中热油，放姜片、香菇炒出香气，再加木耳和白菜梗炒2分钟。","倒入南乳汁和余下热水，放腐竹、油豆腐，加盖小火焖约10分钟。","铺上白菜叶与粉丝，用筷子把粉丝按进汤里，再煮3至5分钟，食材全熟、锅底还留少许汤汁时上桌。"],
+ tip:"家常版用泡好的腐竹省时间。选不辣的原味南乳，先放半块，尝过汤汁再补另一半。"},
+{id:1506,name:"水芹炒粉丝",cat:"纯素",sub:"叶菜",cuisine:"hainan",icon:"🥬",time:18,tags:["海南","海南菜","琼菜","青菜","水芹菜","清炒","芹菜炒粉丝"],
+ ingredients:[{n:"水芹菜",a:"250g"},{n:"绿豆粉丝",a:"60g"},{n:"姜丝",a:"5g"},{n:"生抽",a:"8ml"},{n:"食用油",a:"15ml"},{n:"热水",a:"60ml"}],
+ steps:["粉丝按包装说明泡至能弯折，剪成便于夹取的长度，沥干。","水芹去根，洗净切成约4厘米的段，较粗的茎和嫩叶分开。","热锅下油炒香姜丝，放水芹茎大火翻炒约1分钟。","放入粉丝、热水和生抽，翻匀后盖上焖2分钟。加入嫩叶，翻炒至菜熟、粉丝通透，趁热装盘。"],
+ tip:"用细茎水芹，清香比西芹明显。粉丝开始变软就少量加水，拌炒时用筷子挑松，容易根根分开。"},
+{id:1507,name:"铺前糟粕醋海鲜煲",cat:"汤",sub:"海鲜汤",cuisine:"hainan",icon:"🦐",time:25,tags:["海南","海南菜","琼菜","文昌","海鲜","糟粕醋火锅","糟粕醋海鲜锅","酸汤","包菜"],
+ ingredients:[{n:"原味无辣糟粕醋汤底（已调好）",a:"800ml"},{n:"鲜虾",a:"250g"},{n:"鲜鱿鱼",a:"180g"},{n:"包菜",a:"200g"},{n:"熟海带丝",a:"60g"},{n:"番茄",a:"1个"},{n:"姜",a:"3片"}],
+ steps:["包菜洗净用手撕成大片，番茄切块。鲜虾去虾线，鱿鱼清理干净切圈。","糟粕醋汤底倒入锅中，放入姜片、番茄和海带丝，大火煮开后转中火煮约5分钟。","放入包菜煮约2分钟，再放鲜虾，待汤重新沸腾后放入鱿鱼圈。","继续煮至虾肉、鱿鱼完全熟透，肉质紧实不透明，盛入大碗，保留酸汤。"],
+ tip:"用原味无辣的汤底，不加另附的辣酱包。若买的是浓缩底料，按包装比例兑到800ml。包菜厚梗先放，叶片晚放，吸汤又带一点脆。"},
+{id:1508,name:"椰奶清补凉",cat:"甜品",sub:"糖水",cuisine:"hainan",icon:"🥥",time:12,tags:["海南","海南菜","琼菜","椰汁清补凉","椰奶","清补凉","糖水","夏季"],
+ ingredients:[{n:"无糖椰奶饮品",a:"400ml"},{n:"熟绿豆",a:"60g"},{n:"熟红豆",a:"60g"},{n:"熟薏米",a:"50g"},{n:"西瓜果肉",a:"150g"},{n:"即食烧仙草",a:"100g"},{n:"葡萄干",a:"10g"}],
+ steps:["选可直接食用的熟红豆、绿豆和薏米，沥去多余汁水，分装到两只碗里。","西瓜去籽切小块，烧仙草切小方块，铺在豆子上。","每碗倒入约200ml椰奶，撒上葡萄干，轻轻搅拌即可。"],
+ tip:"用可以直接喝的椰奶。西瓜和葡萄干已有甜味，可以先尝一口再决定要不要加糖。"}
 ];
 
 // 只在家庭菜单中排除，保留原菜谱和编号。所有推荐、链接和导出统一使用 DISHES。
-const FAMILY_AVOID = /韭|青(?:红|尖|辣|线|甜|彩|圆|灯笼|螺丝|美人)?椒|杭椒|螺丝椒|二荆条|青、红椒/;
+const FAMILY_AVOID = /剁(?:红|鲜|小米|干)?(?:辣椒|椒|辣子|海椒)|韭|青(?:红|尖|辣|线|甜|彩|圆|灯笼|螺丝|美人)?椒|杭椒|螺丝椒|二荆条|青、红椒/;
 // 保留尚未上线的 65 道旧菜及编号，家庭菜单只启用原站和本次新增的菜。
 const DISHES = RECIPE_CATALOG.filter(d =>
   (d.id < 801 || d.id > 865) && !FAMILY_AVOID.test(JSON.stringify(d))
@@ -3048,6 +3084,7 @@ function applyExclusions(pool, {browseSweet = false} = {}) {
 /* 自动推断tag */
 function dishTags(d) {
   const t = new Set(d.tags || []);
+  if (d.cuisine === 'hainan') t.add('海南');
   if (d.cuisine === 'canton') t.add('广东');
   if (d.cuisine === 'jiangzhe') t.add('江浙');
   if (d.cuisine === 'local') t.add('家常');
@@ -3514,6 +3551,7 @@ function applyPreset(pool, preset) {
   if (preset === 'light')   return pool.filter(d => hasTag(d,'清爽')||hasTag(d,'清淡')||hasTag(d,'低脂')||d.cat==='凉菜'||d.cat==='汤'||d.cat==='甜品');
   if (preset === 'health')  return pool.filter(d => hasTag(d,'三高友好')||hasTag(d,'低脂')||hasTag(d,'降糖')||hasTag(d,'降脂')||hasTag(d,'补脑')||hasTag(d,'清淡'));
   if (preset === 'jiangzhe')return pool.filter(d => d.cuisine === 'jiangzhe');
+  if (preset === 'hainan') return pool.filter(d => d.cuisine === 'hainan');
   if (preset === 'canton')  return pool.filter(d => d.cuisine === 'canton');
   if (preset === 'fujian')  return pool.filter(d => d.cuisine === 'fujian');
   if (preset === 'hunan')   return pool.filter(d => d.cuisine === 'hunan');
@@ -3536,8 +3574,8 @@ function generateCombo() {
   const lockedSoup = lockedDishes.filter(d => d.cat === '汤');
   const lockedDessert = lockedDishes.filter(d => d.cat === '甜品');
 
-  let pool = filterByCuisine(DISHES);
-  pool = applyPreset(pool, STATE.preset);
+  // 菜谱库的地区标签只用于浏览，首页搭配按首页选定的偏好生成。
+  let pool = applyPreset(DISHES, STATE.preset);
   pool = applyExclusions(pool);
   pool = pool.filter(d => !lockedIds.has(d.id));
 
@@ -3638,7 +3676,7 @@ function renderRec() {
         <div class="dish-name">${d.name}</div>
         <div class="dish-tags">
           <span class="dish-tag">${d.cat}</span>
-          <span class="dish-tag cuisine">${({canton:'CANTON · 广东',jiangzhe:'JIANGZHE · 江浙',fujian:'FUJIAN · 福建',hunan:'HUNAN · 湘菜',chaoshan:'CHAOSHAN · 潮汕'})[d.cuisine] || 'CHEF · 厨师'}</span>
+          <span class="dish-tag cuisine">${({hainan:'HAINAN · 海南',canton:'CANTON · 广东',jiangzhe:'JIANGZHE · 江浙',fujian:'FUJIAN · 福建',hunan:'HUNAN · 湘菜',chaoshan:'CHAOSHAN · 潮汕'})[d.cuisine] || 'CHEF · 厨师'}</span>
           <span class="dish-tag">${d.time} min</span>
         </div>
       </div>
@@ -4421,7 +4459,7 @@ ${dishes.map(d => `
   <div class="menu-line">
     <div class="slot">${slotName[d._slot]||d.cat}</div>
     <div class="dn">${d.name}</div>
-    <div class="meta">${d.time} min · ${d.cuisine==='canton'?'广东':'本地'}</div>
+    <div class="meta">${d.time} min · ${d.cuisine==='hainan'?'海南':d.cuisine==='canton'?'广东':'本地'}</div>
   </div>
 `).join('')}
 
@@ -4442,7 +4480,7 @@ ${dishes.map(d => `
 ${dishes.map(d => `
   <div class="recipe">
     <h2>${d.name}</h2>
-    <div class="rmeta">${d.cat} · ${d.sub} · ${d.cuisine==='canton'?'广东风味':'厨师拿手'} · ${d.time} 分钟</div>
+    <div class="rmeta">${d.cat} · ${d.sub} · ${d.cuisine==='hainan'?'海南风味':d.cuisine==='canton'?'广东风味':'厨师拿手'} · ${d.time} 分钟</div>
     <h3>食材 · Ingredients</h3>
     <div class="ing-block">
       ${d.ingredients.map(i => `<span>${i.n} <span class="amt">${i.a}</span></span>`).join('')}
@@ -4494,7 +4532,7 @@ function openModal(d) {
   }
   document.getElementById('modalSub').innerHTML = `
     <span class="ms-chip">${d.cat} · ${d.sub}</span>
-    <span class="ms-chip">${({canton:'CANTON · 广东',jiangzhe:'JIANGZHE · 江浙',fujian:'FUJIAN · 福建',hunan:'HUNAN · 湘菜',chaoshan:'CHAOSHAN · 潮汕'})[d.cuisine] || 'CHEF · 厨师'}</span>
+    <span class="ms-chip">${({hainan:'HAINAN · 海南',canton:'CANTON · 广东',jiangzhe:'JIANGZHE · 江浙',fujian:'FUJIAN · 福建',hunan:'HUNAN · 湘菜',chaoshan:'CHAOSHAN · 潮汕'})[d.cuisine] || 'CHEF · 厨师'}</span>
     <span class="ms-chip">${d.time} MIN</span>
     ${d.variant ? '<span class="ms-chip">' + d.variant + '</span>' : ''}
   `;
@@ -4672,7 +4710,7 @@ function exportShop() {
 // 仅用于菜谱库，浏览某一组菜不会改变首页推荐或共享菜单。
 let libraryPick = '';
 const libraryFilters = new Map([
-  ['cabbage', d => d.name.includes('包菜')],
+  ['cabbage', d => d.name.includes('包菜') || d.tags?.includes('包菜')],
   ['greens', d => d.sub === '叶菜' || d.tags?.includes('青菜')],
   ['wok', d => d.tags?.includes('家常炝炒')],
   ['sweet', d => d.tags?.includes('甜味烧肉')],
@@ -4680,13 +4718,15 @@ const libraryFilters = new Map([
   ['beef', d => d.tags?.includes('牛肉精选')]
 ]);
 function selectLibraryPick(pick) {
-  libraryPick = pick;
+  // 海南菜使用下方地区标签，和其他地区一样支持叠加菜品类别。
+  const showHainan = pick === 'hainan';
+  libraryPick = showHainan ? '' : pick;
   document.getElementById('searchInput').value = '';
   if (pick) {
-    STATE.cuisine = 'all';
+    STATE.cuisine = showHainan ? 'hainan' : 'all';
     STATE.catFilter = null;
     document.querySelectorAll('#cuisineTabsMenu .tab').forEach(tab => {
-      tab.classList.toggle('active', tab.dataset.cuisine === 'all');
+      tab.classList.toggle('active', tab.dataset.cuisine === STATE.cuisine);
     });
     document.getElementById('cuisineTabsMenu').scrollLeft = 0;
   }
@@ -4698,7 +4738,8 @@ function selectLibraryPick(pick) {
 function libraryResults(kw, pick) {
   const match = libraryFilters.get(pick);
   // 主动打开含甜口菜的精选分组时可以看全部做法，首页推荐仍遵守偏好。
-  const browseSweet = pick === 'sweet' || pick === 'yuezhe' || pick === 'beef';
+  const browseSweet = pick === 'sweet' || pick === 'yuezhe' || pick === 'beef' ||
+    STATE.cuisine === 'hainan' || /^(海南菜?|琼菜|藤桥(炸?排骨)?)$/.test(kw);
   let pool = applyExclusions(filterByCuisine(DISHES), {browseSweet});
   if (match) pool = pool.filter(match);
   if (STATE.catFilter) pool = pool.filter(d => d.cat === STATE.catFilter);
@@ -4727,7 +4768,9 @@ function renderMenu() {
   const groups = {};
   pool.forEach(d => {
     let key = d.cat + ' · ' + d.sub;
-    if (libraryPick === 'sweet') {
+    if (STATE.cuisine === 'hainan') {
+      key = d.cat === '汤' || d.cat === '甜品' ? '汤煲与甜品' : hasTag(d,'青菜') ? '青菜与素煲' : '鸡饭与肉菜';
+    } else if (libraryPick === 'sweet') {
       key = d.tags.find(t => ['蜜汁焦香','浓油赤酱','果香','咸甜家常'].includes(t)) || '其他甜口烧肉';
     } else if (libraryPick === 'yuezhe') {
       key = d.cuisine === 'canton' ? '广东菜' : '浙江菜';
@@ -4747,7 +4790,7 @@ function renderMenu() {
   Object.entries(groups).forEach(([k, list]) => {
     html += `<div class="menu-section"><h3>${k} （${list.length}）</h3><div class="menu-grid">`;
     list.forEach(d => {
-      const details = [d.variant, (libraryPick === 'yuezhe' || libraryPick === 'beef') && isSweetDish(d) ? '咸甜' : '', libraryPick ? d.time + ' 分钟' : ''].filter(Boolean).join(' · ');
+      const details = [d.variant, (libraryPick === 'yuezhe' || libraryPick === 'beef' || STATE.cuisine === 'hainan') && isSweetDish(d) ? '咸甜' : '', (libraryPick || STATE.cuisine === 'hainan') ? d.time + ' 分钟' : ''].filter(Boolean).join(' · ');
       html += `<div class="menu-item" onclick='openModalById(${d.id})'>
         <div class="mi-icon ${categoryIconClass(d.cat)}"><span style="position:relative;z-index:1;">${d.icon}</span></div>
         <div class="mi-name">${d.name}${details ? '<span class="mi-time">' + details + '</span>' : ''}</div>
@@ -4799,7 +4842,7 @@ function renderHistory() {
     if (!dishes.length) return;
     const date = new Date(menu.savedAt);
     const dateStr = `${date.getMonth()+1}/${date.getDate()} ${String(date.getHours()).padStart(2,'0')}:${String(date.getMinutes()).padStart(2,'0')}`;
-    const presetLabel = {random:'随机',light:'清爽',health:'三高',kids:'小朋友',jiangzhe:'江浙',canton:'广东',fujian:'福建',hunan:'湘菜',chaoshan:'潮汕',chef:'厨师'}[menu.preset] || menu.preset || '';
+    const presetLabel = {random:'随机',light:'清爽',health:'三高',kids:'小朋友',hainan:'海南',jiangzhe:'江浙',canton:'广东',fujian:'福建',hunan:'湘菜',chaoshan:'潮汕',chef:'厨师'}[menu.preset] || menu.preset || '';
     html += `
       <div class="saved-menu-card">
         <div class="smc-head">
@@ -4883,7 +4926,11 @@ function bindCuisineTabs() {
   });
   document.querySelectorAll('#cuisineTabsMenu .tab').forEach(tab => {
     tab.onclick = () => {
-      // 处理 cuisine 切换
+      // 从别的精选切到海南时，清空不相干的搜索和精选条件。
+      if (tab.dataset.cuisine === 'hainan') {
+        selectLibraryPick('hainan');
+        return;
+      }
       if (tab.dataset.cuisine) {
         document.querySelectorAll('#cuisineTabsMenu .tab[data-cuisine]').forEach(t=>t.classList.remove('active'));
         tab.classList.add('active');
@@ -4971,7 +5018,7 @@ async function init() {
   renderHistory();
   renderMenu();
   const pick = urlParams.get('collection');
-  if (libraryFilters.has(pick) && !roomFromUrl && !shared) {
+  if (!shared && (pick === 'hainan' || (libraryFilters.has(pick) && !roomFromUrl))) {
     selectLibraryPick(pick);
     switchView('menu', document.getElementById('libraryNav'));
   }
