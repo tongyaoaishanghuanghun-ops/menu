@@ -797,6 +797,7 @@
       <span class="preset-chip" data-preset="health">🩺 三高</span>
       <span class="preset-chip" data-preset="kids">👶 小朋友</span>
       <span class="preset-chip" data-preset="jiangzhe">🍃 江浙</span>
+      <span class="preset-chip" data-preset="macao">🍳 澳门</span>
       <span class="preset-chip" data-preset="hainan">🥥 海南</span>
       <span class="preset-chip" data-preset="canton">🦐 广东</span>
       <span class="preset-chip" data-preset="fujian">🥟 福建</span>
@@ -907,6 +908,7 @@
   <p id="fishBrowseNote" hidden>首页仍排除鱼类。想让鱼菜参与搭配，请到首页取消勾选「鱼类」。</p>
   <div class="tabs" id="cuisineTabsMenu">
     <div class="tab active" data-cuisine="all">All · 全部</div>
+    <div class="tab" data-cuisine="macao">澳门菜</div>
     <div class="tab" data-cuisine="hainan">海南菜</div>
     <div class="tab" data-cuisine="local">厨师</div>
     <div class="tab" data-cuisine="canton">广东</div>
@@ -2779,7 +2781,53 @@ const RECIPE_CATALOG = [
 {id:1711,name:"奶香红薯饼",cat:"荤素",sub:"点心",cuisine:"local",icon:"🍠",time:30,tags:["不辣香脆","软嫩版","儿童","下午茶","奶香地瓜饼","含乳"],
  ingredients:[{n:"去皮红薯",a:"300g"},{n:"牛奶",a:"30ml"},{n:"面粉",a:"40g"},{n:"食用油",a:"8ml"},{n:"温开水",a:"软嫩版适量"}],
  steps:["红薯切薄片，水开后蒸约15分钟，筷子能轻松穿透时取出，趁热压成泥。","软嫩版：在加入牛奶和面粉之前，先留一份熟红薯泥，加适量温开水调成容易吞咽的质地。","其余红薯泥放至温热，分次拌入牛奶和面粉，调到能摊成饼，压成约半厘米厚的小圆饼。","平底锅刷一层薄油，中小火每面煎约3分钟，确认饼心全熟、没有生面糊，表面微酥即可。"],
- tip:"只靠红薯本身的甜味，不另加糖。红薯水分不同，牛奶可以酌量减。"}
+ tip:"只靠红薯本身的甜味，不另加糖。红薯水分不同，牛奶可以酌量减。"},
+
+/* 粤澳精选 · 家庭确认的十一道菜 */
+{id:1801,name:"澳门免治肉碎饭",cat:"荤素",sub:"主食",cuisine:"macao",icon:"🍳",time:25,tags:["粤澳精选","澳门","澳门菜","免治牛肉饭","薯仔粒","肉末"],
+ ingredients:[{n:"牛肉末",a:"200g"},{n:"土豆",a:"1个（约180g）"},{n:"洋葱末",a:"15g（提香用）"},{n:"鸡蛋",a:"2个"},{n:"熟米饭",a:"2碗"},{n:"生抽",a:"12ml"},{n:"老抽",a:"2ml"},{n:"清水",a:"40ml"},{n:"食用油",a:"20ml"}],
+ steps:["土豆去皮切成约1厘米的小丁，冲掉表面淀粉，擦干。生抽、老抽和清水调匀。","平底锅倒一半油，把土豆摊平，中小火煎约10分钟，间中翻面，熟透金黄后盛出。","锅里再放少许油，煸香一小勺洋葱末，加入牛肉末，用锅铲炒散。淋入酱汁，煮到肉末完全熟透，留一点汁拌饭。","另用余油把两个鸡蛋煎至蛋黄和蛋白都凝固。把肉末铺在热饭上，撒上香脆土豆粒，每碗盖一只煎蛋。"],
+ tip:"两人份。薯粒上桌前才撒，保留焦脆的外层。给孩子盛饭时可把薯粒拌入肉汁压软。"},
+{id:1807,name:"澳门猪扒包",cat:"荤素",sub:"主食",cuisine:"macao",icon:"🥖",time:30,tags:["粤澳精选","澳门","澳门菜","猪排包","猪扒","茶餐厅"],
+ ingredients:[{n:"去骨猪里脊排",a:"2片（约240g）"},{n:"原味小面包",a:"2个"},{n:"生抽",a:"10ml"},{n:"姜汁",a:"5ml"},{n:"白糖",a:"2g"},{n:"食用油",a:"10ml"}],
+ steps:["沿猪扒边缘切几道浅口，用肉锤轻拍到约1厘米厚。拌入生抽、姜汁和糖，盖好冷藏腌15分钟。","面包横切，留一侧相连。切面朝下，在干锅里小火烘到边缘酥脆，盛出。","平底锅放油，中火煎猪扒，每面先煎约3分钟，转小火煎到最厚处中心达75℃。取出静置2分钟。","把整块猪扒夹入热面包，趁热吃。给孩子的那份先逆纹切成薄片，再配面包软心。"],
+ tip:"选有薄脆外皮、内里松软的小面包，不抹酱，靠猪扒的肉汁入味。"},
+{id:1808,name:"虾籽捞面",cat:"荤素",sub:"主食",cuisine:"macao",icon:"🍜",time:12,tags:["粤澳精选","澳门","澳门菜","虾子捞面","蛋面","竹升面"],
+ ingredients:[{n:"细鸡蛋面",a:"2饼（约140g）"},{n:"熟干虾籽",a:"8g"},{n:"生抽",a:"8ml"},{n:"芝麻油",a:"5ml"},{n:"热清鸡汤",a:"40ml"}],
+ steps:["选可直接食用的熟干虾籽。干锅小火翻动约20秒，刚出香味就离火。","把生抽、芝麻油和热清鸡汤分入两只碗，拌入一半虾籽。","另起锅烧开足量清水，放入细蛋面，按包装时间煮到面芯熟透，用筷子拨散。","捞起充分沥水，趁热放入碗中挑拌均匀，最后撒上剩下的虾籽。"],
+ tip:"面条宜干爽，先拌少量汤汁，觉得干再添。虾籽有咸味，无需另放盐。"},
+{id:1809,name:"澳门水蟹粥",cat:"荤素",sub:"主食",cuisine:"macao",icon:"🦀",time:65,tags:["粤澳精选","澳门","澳门菜","海鲜粥","蟹肉粥"],
+ ingredients:[{n:"鲜活水蟹",a:"1只（约400g）"},{n:"大米",a:"90g"},{n:"清水",a:"1.2L"},{n:"生姜",a:"10g"},{n:"盐",a:"1g（可省）"}],
+ steps:["大米淘净，水开后下米，重新煮沸转小火，锅盖留缝，煮约40分钟至米粒开花，期间用勺子搅底。","煮粥时洗净水蟹。蒸锅水开后将蟹放在浅盘里蒸约20分钟，检查厚处蟹肉已完全熟透、洁白不透明。若未熟透则继续蒸。","用干净工具去除蟹腮、胃肠和外壳，仔细拆肉，逐块挑净碎壳和硬筋。姜切细丝。","将蟹肉和姜丝放入绵粥，重新煮沸后小火煮约3分钟，尝味再决定是否加盐。"],
+ tip:"家庭版先蒸熟再拆肉，蟹壳不入粥。给孩子盛粥前再检查一遍，去掉姜丝和残留的硬碎片。"},
+{id:1903,name:"瑶柱蛋丝炒沙河粉",cat:"荤素",sub:"主食",cuisine:"canton",icon:"🍜",time:55,tags:["粤澳精选","广东特色","广州","广府","干贝","炒河粉"],
+ ingredients:[{n:"鲜沙河粉",a:"400g"},{n:"小粒干贝（瑶柱）",a:"20g"},{n:"鸡蛋",a:"2个"},{n:"绿豆芽",a:"100g"},{n:"姜丝",a:"5g"},{n:"温水",a:"80ml"},{n:"生抽",a:"15ml"},{n:"食用油",a:"20ml"}],
+ steps:["干贝洗净，加温水浸泡25分钟，连碗放入蒸锅，水开后蒸15分钟至软。取出沥干，稍凉后撕成细丝。","蒸干贝时把鲜河粉轻轻拨散，豆芽洗净沥干。鸡蛋打散，锅中放5ml油，摊成薄蛋皮，两面煎熟后切细丝。","锅烧热，倒入余下的油，先炒香姜丝和干贝丝。加入绿豆芽，大火翻炒约2分钟至熟，盛出备用。","放入河粉，摊开煎约1分钟，沿锅边淋生抽，用筷子挑松。倒回豆芽、干贝丝和蛋丝，翻炒至河粉均匀上色、热透。"],
+ tip:"两人份。豆芽沥干再下锅，河粉用筷子从底部挑起，少用锅铲切压，炒出来更干爽完整。"},
+{id:1904,name:"顺德香煎墨鱼饼",cat:"纯荤",sub:"水产",cuisine:"canton",icon:"🦑",time:30,tags:["粤澳精选","广东特色","佛山","顺德","海鲜","墨鱼胶"],
+ ingredients:[{n:"去皮去骨鲜墨鱼肉",a:"300g"},{n:"鸡蛋清",a:"15g"},{n:"玉米淀粉",a:"10g"},{n:"盐",a:"2g"},{n:"食用油",a:"15ml"}],
+ steps:["将冷藏的墨鱼肉擦干，留60g切成约3毫米的小粒，其余剁成细泥。","墨鱼泥加盐，顺一个方向用力搅拌约2分钟，搅至能黏住勺背。分次拌入蛋清和淀粉，最后加入墨鱼粒。","平底锅放油，用勺子将墨鱼胶分成8份，摊成约1厘米厚的小圆饼。","中小火每面先煎约3分钟。切开最厚的一块，确认中心完全熟透、没有透明的生浆，再盛出。"],
+ tip:"墨鱼泥负责黏合，细粒保留脆弹口感。用冷藏的墨鱼肉，剁好就拌，鱼饼更容易成形。"},
+{id:1907,name:"三乡叉烧濑粉",cat:"荤素",sub:"主食",cuisine:"canton",icon:"🍜",time:15,tags:["粤澳精选","广东特色","中山","三乡","汤粉"],
+ ingredients:[{n:"鲜三乡濑粉",a:"400g"},{n:"广式熟叉烧",a:"140g"},{n:"菜心",a:"150g"},{n:"原味清骨汤",a:"800ml"},{n:"姜片",a:"2片"},{n:"生抽",a:"5ml"},{n:"清水",a:"煮粉用1.5L"}],
+ steps:["菜心洗净，粗梗剖开。熟叉烧切薄片，鲜濑粉轻轻拨散。","清骨汤加姜片煮开，放入叉烧片煮至热透，捞出备用。下菜心煮约2分钟至熟，按汤的咸淡加生抽。","另起锅将清水烧开，放入鲜濑粉，按包装提示煮熟，捞起沥干，分装两碗。","摆上菜心和叉烧，浇上滚热的清骨汤，趁热端上桌。"],
+ tip:"两人份，用现成清骨汤和熟叉烧。濑粉另锅煮，能保留清汤的鲜味，粉条也不容易泡软。"},
+{id:1910,name:"客家酿蛋角",cat:"荤素",sub:"蛋豆",cuisine:"canton",icon:"🍳",time:35,tags:["粤澳精选","广东特色","梅州","客家","蛋角煲"],
+ ingredients:[{n:"鸡蛋",a:"3个"},{n:"猪肉末",a:"120g"},{n:"姜末",a:"3g"},{n:"玉米淀粉",a:"5g"},{n:"生抽",a:"8ml"},{n:"清鸡汤",a:"180ml"},{n:"食用油",a:"12ml"}],
+ steps:["猪肉末加姜末、生抽、淀粉和15ml清鸡汤，搅到有黏性，分成12小份。鸡蛋充分打散。","不粘锅薄刷油，小火舀入约一汤匙蛋液，摊成直径约9厘米的圆皮。趁表面还湿润，在半边铺一份肉馅，边缘留空。","把另一半蛋皮折过来，用锅铲轻压封边，翻面煎至定形后盛出。依次做好其余蛋角。","把蛋角平铺回锅，加入剩下的清鸡汤，煮开后盖盖，小火焖约10分钟。用食物温度计确认最厚处肉馅中心至少达到75℃，未达到就继续焖熟。"],
+ tip:"肉馅摊薄，蛋皮底面刚定形就对折，利用未凝固的蛋液封口。煎好的蛋角还要焖透才能吃。"},
+{id:1912,name:"客家酿香菇",cat:"荤素",sub:"菌菇",cuisine:"canton",icon:"🍄",time:30,tags:["粤澳精选","广东特色","河源","客家","酿冬菇","蒸菜"],
+ ingredients:[{n:"大朵鲜冬菇（香菇）",a:"10朵（约250g）"},{n:"猪肉末",a:"150g"},{n:"姜末",a:"3g"},{n:"生抽",a:"10ml"},{n:"玉米淀粉",a:"10g"},{n:"清水",a:"40ml"},{n:"芝麻油",a:"3ml"}],
+ steps:["鲜冬菇洗净去蒂，吸干水分，菇伞内侧朝上放在带边的浅盘里。","猪肉末加姜末、生抽、芝麻油、5g淀粉和20ml清水，搅到有黏性。菇伞内侧薄撒2g淀粉，将肉馅分成10份填入，轻压贴紧。","蒸锅水开后放入浅盘，大火蒸约15分钟。确认最厚处肉馅中心至少达到75℃，不足就继续蒸。","把盘中汤汁倒进小锅，煮开。剩下的3g淀粉加20ml清水调匀，边搅边少量加入，煮到汁水微稠，淋回冬菇上。"],
+ tip:"选菇伞厚、大小接近的鲜冬菇，填馅时压紧边缘。原汁勾薄芡就能带出菇香。"},
+{id:1913,name:"潮汕南姜卤鹅",cat:"纯荤",sub:"禽类",cuisine:"chaoshan",icon:"🪿",time:115,tags:["粤澳精选","广东特色","潮汕","潮州","卤味","卤鹅腿"],
+ ingredients:[{n:"带骨鹅腿",a:"2只（共约1kg）"},{n:"鲜南姜",a:"60g"},{n:"八角",a:"2颗"},{n:"桂皮",a:"1小段（约3g）"},{n:"生抽",a:"100ml"},{n:"老抽",a:"15ml"},{n:"冰糖",a:"10g"},{n:"清水",a:"焯水用1.5L，卤汁用约1.2L"}],
+ steps:["鹅腿剪去多余脂肪，冷水入锅，煮开后焯约3分钟，捞出沥干。鲜南姜洗净拍裂，切厚片。","选能刚好放下两只鹅腿的深锅，放入南姜、八角、桂皮、生抽、老抽、冰糖和约1.2L清水，煮开后放入鹅腿，卤汁以基本浸过鹅腿为宜。","再次煮开后转小火，盖盖保持微沸约70分钟，每隔20分钟翻一次面，舀卤汁浇在露出汤面的部位。","温度计避开骨头，插入最厚的腿肉，确认中心至少达到75℃且肉质已软，未达到就继续卤。关火浸15分钟。","捞出鹅腿稍晾，用干净的熟食刀板去骨切片。撇掉卤汁表面的油，把少量卤汁重新煮开，淋在鹅肉上。"],
+ tip:"鲜南姜带有清新的辛香，拍裂后更容易入味。卤汁只需微微冒泡，鹅皮更完整。"},
+{id:1916,name:"沙姜炒章鱼",cat:"纯荤",sub:"水产",cuisine:"canton",icon:"🐙",time:15,tags:["粤澳精选","广东特色","湛江","粤西","八爪鱼","海鲜"],
+ ingredients:[{n:"原味熟章鱼足",a:"300g"},{n:"鲜沙姜",a:"25g"},{n:"生抽",a:"8ml"},{n:"清水",a:"15ml"},{n:"食用油",a:"12ml"}],
+ steps:["选用已煮熟的原味章鱼足，吸干表面水分。粗的部位斜切薄片，细的部位切小段。","鲜沙姜洗净刮皮，拍碎后粗剁。生抽和清水调匀，放在灶边备用。","锅中放油，中小火下沙姜碎炒约30秒，闻到香味后转大火，倒入章鱼快速翻炒约1分钟。","沿锅边淋入调好的生抽，继续翻炒到章鱼中心也热透、锅底汁水收干，立即盛出。"],
+ tip:"用熟章鱼足省去预煮时间。下锅前先吸干水分，调味汁一次备好，快炒更容易保留弹性。"}
 ];
 
 // 只在家庭菜单中排除，保留原菜谱和编号。所有推荐、链接和导出统一使用 DISHES。
@@ -3106,6 +3154,7 @@ function applyExclusions(pool, {browseSweet = false, browseFish = false} = {}) {
 /* 自动推断tag */
 function dishTags(d) {
   const t = new Set(d.tags || []);
+  if (d.cuisine === 'macao') t.add('澳门');
   if (d.cuisine === 'hainan') t.add('海南');
   if (d.cuisine === 'canton') t.add('广东');
   if (d.cuisine === 'jiangzhe') t.add('江浙');
@@ -3573,6 +3622,7 @@ function applyPreset(pool, preset) {
   if (preset === 'light')   return pool.filter(d => hasTag(d,'清爽')||hasTag(d,'清淡')||hasTag(d,'低脂')||d.cat==='凉菜'||d.cat==='汤'||d.cat==='甜品');
   if (preset === 'health')  return pool.filter(d => hasTag(d,'三高友好')||hasTag(d,'低脂')||hasTag(d,'降糖')||hasTag(d,'降脂')||hasTag(d,'补脑')||hasTag(d,'清淡'));
   if (preset === 'jiangzhe')return pool.filter(d => d.cuisine === 'jiangzhe');
+  if (preset === 'macao') return pool.filter(d => d.cuisine === 'macao');
   if (preset === 'hainan') return pool.filter(d => d.cuisine === 'hainan');
   if (preset === 'canton')  return pool.filter(d => d.cuisine === 'canton');
   if (preset === 'fujian')  return pool.filter(d => d.cuisine === 'fujian');
@@ -3698,7 +3748,7 @@ function renderRec() {
         <div class="dish-name">${d.name}</div>
         <div class="dish-tags">
           <span class="dish-tag">${d.cat}</span>
-          <span class="dish-tag cuisine">${({hainan:'HAINAN · 海南',canton:'CANTON · 广东',jiangzhe:'JIANGZHE · 江浙',fujian:'FUJIAN · 福建',hunan:'HUNAN · 湘菜',chaoshan:'CHAOSHAN · 潮汕'})[d.cuisine] || 'CHEF · 厨师'}</span>
+          <span class="dish-tag cuisine">${({macao:'MACAO · 澳门',hainan:'HAINAN · 海南',canton:'CANTON · 广东',jiangzhe:'JIANGZHE · 江浙',fujian:'FUJIAN · 福建',hunan:'HUNAN · 湘菜',chaoshan:'CHAOSHAN · 潮汕'})[d.cuisine] || 'CHEF · 厨师'}</span>
           <span class="dish-tag">${d.time} min</span>
         </div>
       </div>
@@ -4481,7 +4531,7 @@ ${dishes.map(d => `
   <div class="menu-line">
     <div class="slot">${slotName[d._slot]||d.cat}</div>
     <div class="dn">${d.name}</div>
-    <div class="meta">${d.time} min · ${d.cuisine==='hainan'?'海南':d.cuisine==='canton'?'广东':'本地'}</div>
+    <div class="meta">${d.time} min · ${d.cuisine==='macao'?'澳门':d.cuisine==='hainan'?'海南':d.cuisine==='canton'?'广东':'本地'}</div>
   </div>
 `).join('')}
 
@@ -4502,7 +4552,7 @@ ${dishes.map(d => `
 ${dishes.map(d => `
   <div class="recipe">
     <h2>${d.name}</h2>
-    <div class="rmeta">${d.cat} · ${d.sub} · ${d.cuisine==='hainan'?'海南风味':d.cuisine==='canton'?'广东风味':'厨师拿手'} · ${d.time} 分钟</div>
+    <div class="rmeta">${d.cat} · ${d.sub} · ${d.cuisine==='macao'?'澳门风味':d.cuisine==='hainan'?'海南风味':d.cuisine==='canton'?'广东风味':'厨师拿手'} · ${d.time} 分钟</div>
     <h3>食材 · Ingredients</h3>
     <div class="ing-block">
       ${d.ingredients.map(i => `<span>${i.n} <span class="amt">${i.a}</span></span>`).join('')}
@@ -4554,7 +4604,7 @@ function openModal(d) {
   }
   document.getElementById('modalSub').innerHTML = `
     <span class="ms-chip">${d.cat} · ${d.sub}</span>
-    <span class="ms-chip">${({hainan:'HAINAN · 海南',canton:'CANTON · 广东',jiangzhe:'JIANGZHE · 江浙',fujian:'FUJIAN · 福建',hunan:'HUNAN · 湘菜',chaoshan:'CHAOSHAN · 潮汕'})[d.cuisine] || 'CHEF · 厨师'}</span>
+    <span class="ms-chip">${({macao:'MACAO · 澳门',hainan:'HAINAN · 海南',canton:'CANTON · 广东',jiangzhe:'JIANGZHE · 江浙',fujian:'FUJIAN · 福建',hunan:'HUNAN · 湘菜',chaoshan:'CHAOSHAN · 潮汕'})[d.cuisine] || 'CHEF · 厨师'}</span>
     <span class="ms-chip">${d.time} MIN</span>
     ${d.variant ? '<span class="ms-chip">' + d.variant + '</span>' : ''}
   `;
@@ -4875,7 +4925,7 @@ function renderHistory() {
     if (!dishes.length) return;
     const date = new Date(menu.savedAt);
     const dateStr = `${date.getMonth()+1}/${date.getDate()} ${String(date.getHours()).padStart(2,'0')}:${String(date.getMinutes()).padStart(2,'0')}`;
-    const presetLabel = {random:'随机',light:'清爽',health:'三高',kids:'小朋友',hainan:'海南',jiangzhe:'江浙',canton:'广东',fujian:'福建',hunan:'湘菜',chaoshan:'潮汕',chef:'厨师'}[menu.preset] || menu.preset || '';
+    const presetLabel = {random:'随机',light:'清爽',health:'三高',kids:'小朋友',macao:'澳门',hainan:'海南',jiangzhe:'江浙',canton:'广东',fujian:'福建',hunan:'湘菜',chaoshan:'潮汕',chef:'厨师'}[menu.preset] || menu.preset || '';
     html += `
       <div class="saved-menu-card">
         <div class="smc-head">
@@ -5051,6 +5101,11 @@ async function init() {
   renderHistory();
   renderMenu();
   const pick = urlParams.get('collection');
+  if (!shared && pick === 'yueao') {
+    document.getElementById('searchInput').value = '粤澳精选';
+    switchView('menu', document.getElementById('libraryNav'));
+    return;
+  }
   if (!shared && (['hainan','kidfish','crunch','sausage'].includes(pick) || (libraryFilters.has(pick) && !roomFromUrl))) {
     selectLibraryPick(pick);
     switchView('menu', document.getElementById('libraryNav'));
