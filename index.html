@@ -364,7 +364,7 @@
     .library-picks { gap: 6px; }
     .menu-section .menu-grid { grid-template-columns: 1fr; }
   }
-  #sweetBrowseNote { margin: 10px 16px 0; font-size: 12px; color: var(--text-soft); }
+  #sweetBrowseNote, #fishBrowseNote { margin: 10px 16px 0; font-size: 12px; color: var(--text-soft); }
   .menu-item .mi-time { display: block; margin-top: 4px; color: var(--text-soft); font: 12px var(--sans); }
   @media (max-width: 400px) {
     .menu-grid .menu-item { padding: 9px; gap: 7px; }
@@ -899,8 +899,12 @@
     <button type="button" data-pick="sweet" aria-pressed="false">甜口烧肉</button>
     <button type="button" data-pick="yuezhe" aria-pressed="false">粤浙精选</button>
     <button type="button" data-pick="beef" aria-pressed="false">牛肉精选</button>
+    <button type="button" data-pick="kidfish" aria-pressed="false">清淡鱼菜</button>
+    <button type="button" data-pick="crunch" aria-pressed="false">香辣脆</button>
+    <button type="button" data-pick="sausage" aria-pressed="false">广式腊肠</button>
   </div>
   <p id="sweetBrowseNote" hidden>这里可以看做法，首页仍会排除甜口菜。</p>
+  <p id="fishBrowseNote" hidden>首页仍排除鱼类。想让鱼菜参与搭配，请到首页取消勾选「鱼类」。</p>
   <div class="tabs" id="cuisineTabsMenu">
     <div class="tab active" data-cuisine="all">All · 全部</div>
     <div class="tab" data-cuisine="hainan">海南菜</div>
@@ -2699,7 +2703,53 @@ const RECIPE_CATALOG = [
 {id:1508,name:"椰奶清补凉",cat:"甜品",sub:"糖水",cuisine:"hainan",icon:"🥥",time:12,tags:["海南","海南菜","琼菜","椰汁清补凉","椰奶","清补凉","糖水","夏季"],
  ingredients:[{n:"无糖椰奶饮品",a:"400ml"},{n:"熟绿豆",a:"60g"},{n:"熟红豆",a:"60g"},{n:"熟薏米",a:"50g"},{n:"西瓜果肉",a:"150g"},{n:"即食烧仙草",a:"100g"},{n:"葡萄干",a:"10g"}],
  steps:["选可直接食用的熟红豆、绿豆和薏米，沥去多余汁水，分装到两只碗里。","西瓜去籽切小块，烧仙草切小方块，铺在豆子上。","每碗倒入约200ml椰奶，撒上葡萄干，轻轻搅拌即可。"],
- tip:"用可以直接喝的椰奶。西瓜和葡萄干已有甜味，可以先尝一口再决定要不要加糖。"}
+ tip:"用可以直接喝的椰奶。西瓜和葡萄干已有甜味，可以先尝一口再决定要不要加糖。"},
+
+/* 家庭核对新增 · 香辣脆、广式腊肠和清淡鱼菜 */
+{id:1631,name:"香辣掌中宝",cat:"纯荤",sub:"禽类",cuisine:"sichuan",icon:"🍗",time:30,tags:["香辣脆","鸡膝软骨肉","川菜","干煸"],
+ ingredients:[{n:"掌中宝（鸡膝软骨肉）",a:"300g"},{n:"干红辣椒",a:"5个"},{n:"花椒",a:"1g"},{n:"生姜",a:"8g"},{n:"生抽",a:"10ml"},{n:"玉米淀粉",a:"8g"},{n:"食用油",a:"20ml"},{n:"熟白芝麻",a:"3g"}],
+ steps:["掌中宝吸干水分，拌入生抽腌10分钟。姜切丝，干红辣椒剪段。","掌中宝拌上玉米淀粉。锅中放15ml油，单层铺开，中火煎约8至10分钟，中途翻面，确认最厚处肉芯至少75℃，盛入干净盘中。","余下5ml油小火炒香姜丝、花椒和干红辣椒。倒回掌中宝，转大火翻炒30秒，撒熟白芝麻。"],
+ tip:"肉块多就分两锅煎，边缘焦香再翻面。回锅干炒，不加水焖，软骨咬起来更脆。"},
+{id:1633,name:"香辣小酥肉",cat:"纯荤",sub:"猪肉",cuisine:"sichuan",icon:"🥩",time:35,tags:["香辣脆","里脊","川菜","酥炸"],
+ ingredients:[{n:"猪里脊",a:"300g"},{n:"红薯淀粉",a:"80g"},{n:"鸡蛋",a:"1个"},{n:"盐",a:"3g"},{n:"花椒粉",a:"2g"},{n:"红辣椒粉",a:"3g"},{n:"食用油",a:"500ml（炸制用）"}],
+ steps:["里脊切约1厘米粗的条，用盐和一半花椒粉抓匀，腌10分钟。","鸡蛋打散，加红薯淀粉调成厚糊，静置5分钟后拌入肉条。","取深锅倒油，油量不超过锅高三分之一。油温约165℃时逐条放入，分批炸约4分钟，至肉条熟透、外壳定型，捞出沥油。","油温升至约185℃，分批复炸20至30秒，捞出沥油。趁热撒红辣椒粉和剩余花椒粉。"],
+ tip:"肉条先抖掉多余的糊再下锅。复炸后摊开放在网架上，别堆叠或盖盖。"},
+{id:1635,name:"干煸藕条",cat:"纯素",sub:"根茎",cuisine:"sichuan",icon:"🥢",time:25,tags:["香辣脆","莲藕","干煸","川菜"],
+ ingredients:[{n:"脆莲藕",a:"350g"},{n:"干红辣椒",a:"4个"},{n:"花椒",a:"1g"},{n:"玉米淀粉",a:"12g"},{n:"盐",a:"2g"},{n:"食用油",a:"25ml"},{n:"熟白芝麻",a:"3g"}],
+ steps:["莲藕去皮，切约半厘米粗的条，冲去表面淀粉。沸水焯约1分钟，沥干后吸去水分。干红辣椒剪段。","藕条裹薄薄一层玉米淀粉。锅中放20ml油，中火摊开煎约6分钟，翻动几次，至熟透、棱角微黄，盛出。","余下5ml油小火炒香花椒和干红辣椒，倒回藕条，大火翻炒30秒，撒盐和熟白芝麻。"],
+ tip:"选脆藕，焯后把藕孔里的水也甩干。盐最后放，藕条不容易出水。"},
+{id:1636,name:"香辣脆薯片",cat:"纯素",sub:"根茎",cuisine:"local",icon:"🥔",time:35,tags:["香辣脆","土豆","薯片","烤箱"],
+ ingredients:[{n:"土豆",a:"1个（约180g）"},{n:"食用油",a:"8ml"},{n:"红辣椒粉",a:"2g"},{n:"花椒粉",a:"0.5g"},{n:"盐",a:"1g"}],
+ steps:["烤箱预热至180℃。土豆去皮切约1.5毫米厚的薄片，换水冲洗两次，逐片吸干。","薯片拌油，单层摊在铺烘焙纸的烤盘上。烤约10分钟后翻面，再烤6至10分钟，边缘浅金黄的先夹出。","将盐、红辣椒粉、花椒粉拌匀，趁热薄撒在薯片上，放网架晾约3分钟。"],
+ tip:"厚薄尽量一致，片与片不重叠。最后几分钟勤看，先烤好的先取出，晾凉后会更脆。"},
+{id:1638,name:"红油脆耳",cat:"凉菜",sub:"凉拌",cuisine:"sichuan",icon:"🥢",time:10,tags:["香辣脆","猪耳","红油","凉拌"],
+ ingredients:[{n:"原味熟猪耳（即食）",a:"250g"},{n:"辣椒红油",a:"15ml"},{n:"花椒粉",a:"0.5g"},{n:"生抽",a:"5ml"},{n:"香醋",a:"8ml"},{n:"熟白芝麻",a:"4g"}],
+ steps:["取冷藏的即食熟猪耳，用干净的熟食刀和砧板，斜切约2毫米厚的薄片。","将辣椒红油、花椒粉、生抽、香醋调匀。","上桌前再将料汁和猪耳片翻拌约20秒，撒上熟白芝麻。"],
+ tip:"斜着切，让每片都带一点软骨。猪耳冷藏后更容易切薄，现拌现吃口感最脆。"},
+{id:1641,name:"广式腊肠炒芥兰",cat:"荤素",sub:"叶菜",cuisine:"canton",icon:"🥬",time:30,tags:["广式腊肠","广东","青菜","家常"],
+ ingredients:[{n:"广式腊肠",a:"80g"},{n:"芥兰",a:"300g"},{n:"姜",a:"6g"},{n:"食用油",a:"5ml"},{n:"生抽",a:"5ml"},{n:"热水",a:"20ml"}],
+ steps:["广式腊肠整根按包装说明蒸熟，预计约20分钟，稍晾后斜切薄片。","蒸腊肠时削去芥兰粗梗的老皮，菜梗斜切薄片，叶片切段，姜切片。","热锅放油，炒香姜片，下芥兰梗大火炒1分钟，淋热水加盖焖1分钟。","加入芥兰叶，炒至叶片变软、菜梗断生，放入腊肠片，沿锅边淋生抽，翻炒约30秒即可。"],
+ tip:"芥兰梗和叶分开下锅，菜梗爽脆，叶片也能保持嫩绿。"},
+{id:1642,name:"广式腊肠炒包菜",cat:"荤素",sub:"叶菜",cuisine:"canton",icon:"🥬",time:30,tags:["广式腊肠","广东","包菜","青菜","手撕包菜"],
+ ingredients:[{n:"广式腊肠",a:"80g"},{n:"包菜",a:"350g"},{n:"姜",a:"5g"},{n:"食用油",a:"5ml"},{n:"生抽",a:"5ml"}],
+ steps:["广式腊肠整根按包装说明蒸熟，预计约20分钟，稍晾后斜切薄片。","蒸腊肠时把包菜洗净沥干，叶片撕成小块，厚梗切薄片，姜切丝。","锅中放油，中小火下姜丝和腊肠片，炒约20秒出香味，先把腊肠盛出。","转大火炒包菜梗约30秒，再下叶片翻炒约2分钟，炒至叶片微卷、厚梗断生。","倒回腊肠，沿锅边淋入生抽，快速翻匀出锅。"],
+ tip:"包菜洗完尽量沥干。锅小就分两次炒，最后合锅拌入腊肠，菜叶更容易炒出焦边。"},
+{id:1644,name:"广式腊肠蒸滑鸡",cat:"纯荤",sub:"禽类",cuisine:"canton",icon:"🍗",time:45,tags:["广式腊肠","广东","鸡腿肉","蒸菜"],
+ ingredients:[{n:"广式腊肠",a:"70g"},{n:"去骨鸡腿肉",a:"300g"},{n:"姜",a:"8g"},{n:"生抽",a:"10ml"},{n:"玉米淀粉",a:"6g"},{n:"清水",a:"15ml"},{n:"食用油",a:"5ml"}],
+ steps:["广式腊肠整根按包装说明蒸熟，预计约20分钟，用干净的熟食刀板斜切成薄片。","蒸腊肠时，鸡腿肉切成约2厘米的块，加入姜丝、生抽和清水抓匀，再拌入淀粉和油，冷藏腌10分钟。","鸡块在浅盘中铺成一层，水开后上锅大火蒸约12分钟。用食物温度计确认最厚鸡块中心至少达到75℃，未达到就继续蒸熟。","在熟鸡肉上铺好腊肠片，再蒸2分钟，出锅后拌匀盘底的汁水。"],
+ tip:"鸡块不要堆叠，先让鸡肉吸收水分，再拌淀粉和油，蒸好后更嫩滑。"},
+{id:1646,name:"广式腊肠炒饭",cat:"荤素",sub:"主食",cuisine:"canton",icon:"🍚",time:35,tags:["广式腊肠","广东","炒饭","主食"],
+ ingredients:[{n:"广式腊肠",a:"80g"},{n:"熟米饭",a:"400g"},{n:"鸡蛋",a:"2个"},{n:"胡萝卜",a:"60g"},{n:"熟玉米粒",a:"50g"},{n:"食用油",a:"10ml"},{n:"生抽",a:"8ml"}],
+ steps:["广式腊肠整根按包装说明蒸熟，预计约20分钟，稍晾后切片，再切成小丁。","蒸腊肠时把熟米饭拨散，胡萝卜切小丁，鸡蛋打散。","热锅加一半油，倒入鸡蛋炒至凝固，用锅铲划成小块盛出。","加剩余的油，中火炒胡萝卜丁约2分钟，加入米饭和玉米粒，转大火翻炒至米饭粒粒散开、整锅热透。","放入腊肠丁和鸡蛋，沿锅边淋生抽，再翻炒约1分钟至均匀入味。"],
+ tip:"两人份。选稍干爽的熟米饭，先把饭团拨开再下锅，腊肠最后放，口感更润。"},
+{id:1601,name:"清蒸鳕鱼",cat:"纯荤",sub:"鱼类",cuisine:"local",icon:"🐟",time:15,tags:["儿童","清淡","清淡鱼菜","真鳕鱼"],
+ ingredients:[{n:"去皮大西洋鳕鱼柳",a:"200g"},{n:"姜片",a:"2片"},{n:"清水",a:"1勺"}],
+ steps:["用已解冻的鱼柳，擦干后顺纹摸一遍，拔掉残留的小刺。分成厚约2厘米的鱼块。","姜片垫盘底，平铺鱼块，加一勺清水。水开后上锅蒸约8分钟。","检查最厚处，中心达到63℃再出锅，没熟就继续蒸。夹去姜片，沿纹理拆成小片，再逐片检查鱼刺。"],
+ tip:"清蒸只用姜去腥，不加酒或酱汁。给小朋友吃前按咀嚼能力把鱼肉压碎。"},
+{id:1604,name:"嫩煎比目鱼柳",cat:"纯荤",sub:"鱼类",cuisine:"local",icon:"🐟",time:15,tags:["儿童","清淡","清淡鱼菜","比目鱼"],
+ ingredients:[{n:"去皮比目鱼柳",a:"200g"},{n:"食用油",a:"5ml"},{n:"清水",a:"15ml"}],
+ steps:["解冻鱼柳，顺纹检查并去掉细刺。擦去多余水分，切成厚度均匀的两段。","不粘锅里刷薄油，中小火每面先煎约2分钟，沿锅边加少许清水，加盖焖至最厚处达到63℃。","用锅铲托起鱼柳，顺着纹理拆成小片，逐片复查有无细刺，按孩子咀嚼能力压碎。"],
+ tip:"薄鱼柳用小火煎，稍加水焖熟，边缘也能保持柔软。"}
 ];
 
 // 只在家庭菜单中排除，保留原菜谱和编号。所有推荐、链接和导出统一使用 DISHES。
@@ -3014,9 +3064,9 @@ function isSweetDish(d) {
   if (d.tags?.includes('甜口')) return true;
   return /糖醋|蜜汁|咕咾|糖藕|八宝饭|双皮奶|酒酿|银耳莲子|桃胶|牛奶炖蛋|蜜豆/.test(d.name);
 }
-function applyExclusions(pool, {browseSweet = false} = {}) {
+function applyExclusions(pool, {browseSweet = false, browseFish = false} = {}) {
   return pool.filter(d => {
-    if (STATE.excludeFish && isFishDish(d)) return false;
+    if (STATE.excludeFish && isFishDish(d) && !(browseFish && d.tags?.includes('清淡鱼菜'))) return false;
     if (STATE.excludeGarlicScallion && isGarlicScallionDish(d)) return false;
     if (!browseSweet && STATE.excludeSweet && isSweetDish(d)) return false;
     return true;
@@ -3500,7 +3550,7 @@ function applyPreset(pool, preset) {
   if (preset === 'chaoshan')return pool.filter(d => d.cuisine === 'chaoshan');
   if (preset === 'sichuan') return pool.filter(d => d.cuisine === 'sichuan');
   if (preset === 'chef')    return pool.filter(d => d.cuisine === 'local');
-  if (preset === 'kids')    return pool.filter(d => hasTag(d,'儿童')||hasTag(d,'营养均衡')||/番茄|玉米|蒸蛋|蛋炒|滑蛋|肉饼|牛肉饭|牛肉面|云吞|馄饨|饺子|玉米煎|蛋包|山药|胡萝卜|土豆|鸡腿|鸡翅|肉丸|椰汁|椰浆/.test(d.name));
+  if (preset === 'kids')    return pool.filter(d => !d.tags?.includes('香辣脆') && (hasTag(d,'儿童')||hasTag(d,'营养均衡')||/番茄|玉米|蒸蛋|蛋炒|滑蛋|肉饼|牛肉饭|牛肉面|云吞|馄饨|饺子|玉米煎|蛋包|山药|胡萝卜|土豆|鸡腿|鸡翅|肉丸|椰汁|椰浆/.test(d.name)));
   return pool;
 }
 
@@ -4657,7 +4707,10 @@ const libraryFilters = new Map([
   ['wok', d => d.tags?.includes('家常炝炒')],
   ['sweet', d => d.tags?.includes('甜味烧肉')],
   ['yuezhe', d => d.tags?.includes('粤浙精选')],
-  ['beef', d => d.tags?.includes('牛肉精选')]
+  ['beef', d => d.tags?.includes('牛肉精选')],
+  ['kidfish', d => d.tags?.includes('清淡鱼菜')],
+  ['crunch', d => d.tags?.includes('香辣脆')],
+  ['sausage', d => d.ingredients.some(i => i.n.includes('广式腊肠'))]
 ]);
 function selectLibraryPick(pick) {
   // 海南菜使用下方地区标签，和其他地区一样支持叠加菜品类别。
@@ -4682,7 +4735,8 @@ function libraryResults(kw, pick) {
   // 主动打开含甜口菜的精选分组时可以看全部做法，首页推荐仍遵守偏好。
   const browseSweet = pick === 'sweet' || pick === 'yuezhe' || pick === 'beef' ||
     STATE.cuisine === 'hainan' || /^(海南菜?|琼菜|藤桥(炸?排骨)?)$/.test(kw);
-  let pool = applyExclusions(filterByCuisine(DISHES), {browseSweet});
+  const browseFish = pick === 'kidfish' || /鳕鱼|比目鱼|清淡鱼菜/.test(kw);
+  let pool = applyExclusions(filterByCuisine(DISHES), {browseSweet, browseFish});
   if (match) pool = pool.filter(match);
   if (STATE.catFilter) pool = pool.filter(d => d.cat === STATE.catFilter);
   if (kw) {
@@ -4701,6 +4755,7 @@ function renderMenu() {
     pool.sort((a,b) => Number(!!b.greenGroup) - Number(!!a.greenGroup));
   }
   document.getElementById('sweetBrowseNote').hidden = !(STATE.excludeSweet && pool.some(isSweetDish));
+  document.getElementById('fishBrowseNote').hidden = !(STATE.excludeFish && pool.some(isFishDish));
   document.getElementById('menuCount').textContent = pool.length + ' 道菜';
 
   if (!pool.length) {
@@ -4710,7 +4765,13 @@ function renderMenu() {
   const groups = {};
   pool.forEach(d => {
     let key = d.cat + ' · ' + d.sub;
-    if (STATE.cuisine === 'hainan') {
+    if (libraryPick === 'kidfish') {
+      key = '清淡鱼菜';
+    } else if (libraryPick === 'crunch') {
+      key = d.cat === '凉菜' ? '爽脆凉菜' : d.cat === '纯素' ? '香脆蔬食与小吃' : '香辣荤菜';
+    } else if (libraryPick === 'sausage') {
+      key = d.sub === '主食' ? '主食' : '蒸菜与小炒';
+    } else if (STATE.cuisine === 'hainan') {
       key = d.cat === '汤' || d.cat === '甜品' ? '汤煲与甜品' : hasTag(d,'青菜') ? '青菜小炒' : '鸡饭与肉菜';
     } else if (libraryPick === 'sweet') {
       key = d.tags.find(t => ['蜜汁焦香','浓油赤酱','果香','咸甜家常'].includes(t)) || '其他甜口烧肉';
@@ -4960,7 +5021,7 @@ async function init() {
   renderHistory();
   renderMenu();
   const pick = urlParams.get('collection');
-  if (!shared && (pick === 'hainan' || (libraryFilters.has(pick) && !roomFromUrl))) {
+  if (!shared && (['hainan','kidfish','crunch','sausage'].includes(pick) || (libraryFilters.has(pick) && !roomFromUrl))) {
     selectLibraryPick(pick);
     switchView('menu', document.getElementById('libraryNav'));
   }
